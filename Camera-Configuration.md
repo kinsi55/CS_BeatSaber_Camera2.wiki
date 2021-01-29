@@ -1,0 +1,54 @@
+# Camera configs (Camera2/Cameras/*.json)
+
+## viewRect
+Represents the position of the camera view on your screen, x/y 0/0 is the bottom left corner of the window.
+
+## targetPos / targetRot
+When this is a positionable camera it represents the position of the camera in the world, when its a first person camera its the offset to the HMD position
+
+## FOV / antiAliasing / renderScale / FPSLimiter
+I wonder what these ones could do...
+
+## layer
+The Z-Layer of the camera display, the higher the number the further on top it is above overlapping camera views
+
+## type
+Can be `FirstPerson` or `Positionable` (Third person)
+
+## worldCamVisibility
+Defines the visibility of the positionable camera, can be `Visible`, `OnlyInPause` or `Hidden`
+
+## previewScreenSize
+Defines the base size of the ingame preview of what this camera sees (For positionable cameras), can be 0.3 to 3
+
+## visibleObjects
+**Walls**   
+Can be `Visible`, `Transparent` or `Hidden`
+
+Rest should be self-explanatory. Keep in mind "Notes" off is not compatible with custom notes currently.
+
+***
+
+## Smoothfollow
+**position / rotation**   
+Defines how much smoothing there should be, the lower the number the more smoothing there is
+
+**forceUpright**   
+Ignores sideways head tilt making it always upright
+
+## ModmapExtensions
+**moveWithMap**   
+If a Noodle extension map moves / rotates you this camera will follow that movement
+
+**autoOpaqueWalls**   
+Changes your Wall visibility to `Visible` if you're playing a Noodle or Mapping Extensions map
+
+## Follow360
+Makes the camera follow the rotation on 360 maps
+
+## MovementScript
+**scriptList**   
+You can pass a list of movement script names here of which a random one will be picked on every map load
+
+**fromOrigin**   
+When true the `targetPos` and `targetRot` get overwritten when a movement script is in action
