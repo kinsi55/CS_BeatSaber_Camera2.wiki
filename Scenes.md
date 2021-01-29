@@ -7,14 +7,15 @@ Currently, there are these scenes:
 - Replay
 - MultiplayerMenu
 - MultiplayerPlaying
+- FPFC
 - Custom1 / Custom2 / Custom3
 
 Scenes have a hierarchy to them, for example, if you do not specify a specific set of cameras for replays it will try to use the `Playing` scene instead
 
 These hierarchies are:
 
-- MultiplayerMenu > Menu
-- MultiplayerPlaying > Playing > Menu
-- Replay > Playing > Menu
+- FPFC(If active) > MultiplayerMenu > Menu
+- FPFC(If active) > MultiplayerPlaying > Playing > Menu
+- FPFC(If active) > Replay > Playing > Menu
 
 Custom scenes can be used to toggle to "special" views, as an example you could have a "Lightshow" cam you use for breaks as a streamer. If you are on a custom scene and want to switch to the scene that should be active right now you can do that by pressing "F1".
