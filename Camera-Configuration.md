@@ -36,6 +36,9 @@ Defines how much smoothing there should be, the lower the number the more smooth
 **forceUpright**   
 Ignores sideways head tilt making it always upright
 
+**replaySupport**   
+If enabled, while watching a replay the first person camera will be attached to the replay position instead of whatever else it would be (HMD / FPFC)
+
 ## ModmapExtensions
 **moveWithMap**   
 If a Noodle extension map moves / rotates you this camera will follow that movement
