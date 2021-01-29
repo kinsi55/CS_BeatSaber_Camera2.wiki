@@ -3,8 +3,8 @@
 ## enableAutoSwitch
 Automatically switch to the respectice scenes
 
-## dontAutoswitchFromCustom
-When on one of the custom scenes, dont automatically switch away from them
+## autoswitchFromCustom
+When on one of the custom scenes, setting this to False will make it so Camera2 will not automatically switch away from it
 
 ## sceneBindings
 List hotkeys you can use to switch to specific scenes. The specific key names you need to use can be found [Here](https://docs.unity3d.com/ScriptReference/KeyCode.html)
