@@ -10,4 +10,4 @@ Positioning postionable cameras (Third person) can be done from within VR by hol
 
 ## Help with editing the configuration files if you *dont* know JSON
 
-If you dont know how to properly format JSON, something like [JSON Editor Online](https://jsoneditoronline.org) can help you, upload the cam config to it, click the `Copy >` button and edit the values in the right UI. When you're done you can save the edited configuration.
+If you dont know how to properly format JSON, something like [JSON Editor Online](https://jsoneditoronline.org) can help you, upload the cam config to it, Use the "Tree" option at the top instead of the code one and edit the values as pleased. When you're done you can save the edited configuration.
