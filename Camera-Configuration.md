@@ -1,5 +1,7 @@
 # Camera configs (Camera2/Cameras/*.json)
 
+To add more Cameras simply copy the generated main camera config with a different name and edit it as you like. When you're done you can simply reload Camera2 as outlined in the [Wiki landing page](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki)
+
 ## viewRect
 Represents the position of the camera view on your screen, x/y 0/0 is the bottom left corner of the window.
 
