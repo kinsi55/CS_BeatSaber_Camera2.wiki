@@ -12,4 +12,4 @@ Positioning postionable cameras (Third person) can be done from within VR by hol
 
 If you dont know how to properly format JSON, something like [JSON Editor Online](https://jsoneditoronline.org) can help you, upload the cam config to it, Use the "Tree" option at the top instead of the code one and edit the values as pleased. When you're done you can save the edited configuration.
 
-To go **EXTRA SURE** you cant mess stuff up, you can click on the Config option at the top, select JSON Schema, and under URL enter "https://raw.githubusercontent.com/kinsi55/CS_BeatSaber_Camera2/master/Configuration/CameraSettingsSchema.json" and click Ok. This will make make setting some of the values easier and more supervised.
+To go **EXTRA SURE** you cant mess stuff up, you can click on the Config option at the top, select JSON Schema, and under URL enter `https://raw.githubusercontent.com/kinsi55/CS_BeatSaber_Camera2/master/Configuration/CameraSettingsSchema.json` and click Ok. This will make make setting some of the values easier and more supervised.
