@@ -1,4 +1,4 @@
-#Movement Scripts (Camera2/MovementScripts/*.json)
+# Movement Scripts (Camera2/MovementScripts/*.json)
 
 The "known" format for movement scripts was changed from Camera Plus, it is no longer a list of movements, but of keyframes. If you try to load a Camera Plus movement script with Camera2 it will be converted to the new format automatically.
 
