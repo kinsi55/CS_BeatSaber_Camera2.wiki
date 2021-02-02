@@ -4,7 +4,7 @@ To add more Cameras simply copy the generated main camera config with a differen
 
 ### Recommendation
 
-For anything but the main "full screen" camera I strongly recommend you to set Anti Aliasing to 2 or 4, and the render scale to something around at least 1.3, this strongly increases the visual quality.
+For anything but the main "full screen" camera I strongly recommend you to set Anti Aliasing to 2 or 4, and the render scale to something around at least 1.3 if your hardware is capable of handling it, this strongly increases the visual quality.
 
 ## viewRect
 Represents the position of the camera view on your screen, x/y 0/0 is the bottom left corner of the window.
