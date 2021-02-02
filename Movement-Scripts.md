@@ -8,7 +8,7 @@ The "known" format for movement scripts was changed from Camera Plus, it is no l
 When true, the movement script pauses when you pause the song and vice versa.
 
 ## loop
-When true (default), the movement script will only play once and stay on the last keyframe (Useful for creating something like a "Intro" animation when starting a song.
+When true (default), the movement script will only play once and stay on the last keyframe (Useful for creating something like a "Intro" animation when starting a song)
 
 # Frames
 
