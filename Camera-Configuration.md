@@ -36,10 +36,10 @@ Rest should be self-explanatory. Keep in mind "Notes" off is not compatible with
 ***
 
 ## FPSLimiter
-**improveFrametimes**
+**improveFrametimes**   
 When true will, in many cases, cause the camera to render at a higher framerate than what you limit it to. The goal of this is to make recording softwares (Like OBS) more relieably see new frames when they're picking a new frame and thus make the resulting video / stream significantly smoother. Unfortunately this is still not a complete fix (And I dont think there really is a way to fully fix this). The only real way to get the smoothest Video / Stream thats possible is by disabling the FPS limiter (By setting it to a high value like 150).
 
-**limit**
+**limit**   
 Maximum Frames to render per second
 
 ## Smoothfollow
