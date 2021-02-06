@@ -31,7 +31,7 @@ Defines the base size of the ingame preview of what this camera sees (For positi
 **Walls**   
 Can be `Visible`, `Transparent` or `Hidden`
 
-**Notes**
+**Notes**   
 Can be `Visible`, `Hidden` or `ForceCustomNotes` - The latter makes it so the Camera will show your used custom notes, even when you configure Custom Notes to only show them in VR
 
 Rest should be self-explanatory. Keep in mind "Notes" off is not compatible with custom notes currently.
