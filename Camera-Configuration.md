@@ -39,8 +39,8 @@ Rest should be self-explanatory. Keep in mind "Notes" off is not compatible with
 ***
 
 ## FPSLimiter
-**improveFrametimes**   
-When true will, in many cases, cause the camera to render at a higher framerate than what you limit it to. The goal of this is to make recording softwares (Like OBS) more relieably see new frames when they're picking a new frame and thus make the resulting video / stream significantly smoother. Unfortunately this is still not a complete fix (And I dont think there really is a way to fully fix this). The only real way to get the smoothest Video / Stream thats possible is by disabling the FPS limiter (By setting it to a high value like 150).
+
+Unfortunately due to how Unity works it is not really possible to smoothly render the desktop cameras as a different framerate to what you use in VR. I strongly advise you to leave your "Main" view which one primarily looks at at an unlimited Framerate (By setting the limit to 0 or less). Where smoothness is not necessarily important (For something like a side cam) you could still use a limit but in most cases probably dont necessarily need to depending on your Hardware and render quality. Setting your camera to an "Unlimited" framerate will render it at the same Framerate that your Headset runs at, or if none is connected, at the refresh rate of your screen.
 
 **limit**   
 Maximum Frames to render per second
@@ -52,7 +52,7 @@ Defines how much smoothing there should be, the lower the number the more smooth
 **forceUpright**   
 Ignores sideways head tilt making it always upright
 
-**replaySupport**   
+**followReplayPosition**   
 If enabled, while watching a replay the first person camera will be attached to the replay position instead of whatever else it would be (HMD / FPFC)
 
 ## ModmapExtensions
