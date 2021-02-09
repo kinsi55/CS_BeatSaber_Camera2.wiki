@@ -40,7 +40,7 @@ Rest should be self-explanatory. Keep in mind "Notes" off is not compatible with
 
 ## FPSLimiter
 
-Unfortunately due to how Unity works it is not really possible to smoothly render the desktop cameras as a different framerate to what you use in VR. I strongly advise you to leave your "Main" view which one primarily looks at at an unlimited Framerate (By setting the limit to 0 or less). Where smoothness is not necessarily important (For something like a side cam) you could still use a limit but in most cases probably dont necessarily need to depending on your Hardware and render quality. Setting your camera to an "Unlimited" framerate will render it at the same Framerate that your Headset runs at, or if none is connected, at the refresh rate of your screen.
+Unfortunately due to how Unity works it is not really possible to smoothly render the desktop cameras at a different framerate to what you use in VR. I strongly advise you to leave your "Main" view which one primarily looks at at an unlimited Framerate (By setting the limit to 0 or less). Where smoothness is not necessarily important (For something like a side cam) you could still use a limit but in most cases probably dont necessarily need to depending on your Hardware and render quality. Setting your camera to an "Unlimited" framerate will render it at the same Framerate that your Headset runs at, or if none is connected, at the refresh rate of your screen.
 
 **fpsLimit**   
 Maximum Frames to render per second
