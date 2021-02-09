@@ -62,6 +62,9 @@ If a Noodle extension map moves / rotates you this camera will follow that movem
 **autoOpaqueWalls**   
 Changes your Wall visibility to `Visible` if you're playing a Noodle or Mapping Extensions map
 
+**autoHideHUD**   
+Changes your HUD visibility to `false` (Hidden) if you're playing a Noodle or Mapping Extensions map
+
 ## Follow360
 Makes the camera follow the rotation on 360 maps
 
