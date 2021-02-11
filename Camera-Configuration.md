@@ -22,7 +22,7 @@ The Z-Layer of the camera display, the higher the number the further on top it i
 Can be `FirstPerson` or `Positionable` (Third person)
 
 ## worldCamVisibility
-Defines the visibility of the positionable camera, can be `Visible`, `OnlyInPause` or `Hidden`
+Defines the visibility of the positionable camera, can be `Visible`, `HiddenWhilePlaying` or `Hidden`
 
 ## previewScreenSize
 Defines the base size of the ingame preview of what this camera sees (For positionable cameras), can be 0.3 to 3
