@@ -1,7 +1,7 @@
 # Scenes config (Camera2/Scenes.json)
 
 ## enableAutoSwitch
-Automatically switch to the respectice scenes
+Automatically switch to the respective scenes
 
 ## autoswitchFromCustom
 When on one of the custom scenes, setting this to False will make it so Camera2 will not automatically switch away from it
