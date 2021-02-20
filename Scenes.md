@@ -10,7 +10,7 @@ Currently, there are these scenes:
 - FPFC
 - Custom1 / Custom2 / Custom3
 
-Scenes have a hierarchy to them, for example, if you do not specify a specific set of cameras for replays it will try to use the `Playing` scene instead
+Scenes have a hierarchy to them, for example, if you do not specify a specific set of cameras for replays it will try to use the `Playing` scene instead, if that is empty too it will use `Menu`, and only if that happens to be empty as well will it resort to showing *all* cameras.
 
 These hierarchies are:
 
