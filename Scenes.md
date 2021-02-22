@@ -26,7 +26,7 @@ Scenes have a hierarchy / priority order to them. These hierarchies are:
 1. MultiplayerMenu
 2. Menu
 
-The more "Specific" a scene is, the higher its priority is when iterating through the scenes.
+The more "Specific" a scene is, the higher its priority is when deciding which scene should be used.
 
 **Examples**:
 
