@@ -30,7 +30,7 @@ These hierarchies are:
 
 The more "Specific" a scene is, the higher its priority is when iterating through the scenes.
 
-Examples:
+**Examples**:
 
 - You dont have any cameras assigned to any scene => All cameras are active at all times
 
