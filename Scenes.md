@@ -12,7 +12,7 @@ Currently, there are these scenes:
 - FPFC
 - Custom1 / Custom2 / Custom3
 
-Scenes have a hierarchy / priority order to them. These hierarchies are:
+Scenes have a hierarchy / priority order to them, The more "Specific" a scene is the higher its priority is when deciding which scene should be used. These hierarchies are:
 
 * Group 1
 1. FPFC, If active
@@ -25,8 +25,6 @@ Scenes have a hierarchy / priority order to them. These hierarchies are:
 * Group 3
 1. MultiplayerMenu
 2. Menu
-
-The more "Specific" a scene is, the higher its priority is when deciding which scene should be used.
 
 **Examples**:
 
