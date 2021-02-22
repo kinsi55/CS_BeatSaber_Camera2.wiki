@@ -1,0 +1,13 @@
+# Camera2.SDK.OverrideToken
+
+Used to request a token that can be used to override certain values of a given camera. Only one OverrideToken can exist at a given time for a given camera, globally. The token is valid indefinitely as long as the camera is not deleted. When you are done using it you are supposed to `.Close()` it to restore the camera back to its original values and possibly give others access.
+
+# Camera2.SDK.Cameras
+
+Anything related to Cameras (Enabling / Disabling / Gathering details)
+
+# Camera2.SDK.Scenes
+
+Anything related to Scenes (Switching / Gathering details / ...)
+
+Further documentation exists in [the classes](https://github.com/kinsi55/CS_BeatSaber_Camera2/tree/master/SDK) themselves
