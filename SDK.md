@@ -4,8 +4,6 @@ Used to request a token that can be used to override certain values of a given c
 
 **The Implementation might change at any point, you should probably ALWAYS use try-catch when trying to access / set OverrideToken properties.** Breaking OverrideToken property changes will never result in a special version bump.
 
-A word of notice: the `visibleObjects` property is supposed to have a private setter and will be changed to a private setter in the next version.
-
 # Camera2.SDK.Cameras
 
 Anything related to Cameras (Enabling / Disabling / Gathering details)
