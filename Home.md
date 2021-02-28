@@ -1,6 +1,6 @@
 All config files related to Camera2 can be found in the `Beat Saber/UserData/Camera2` Folder
 
-**Most** settings can be accessed via the Ingame UI, but other things like Scene settings, Movement scripts and some other options can only be changed from within the config files.
+**Most** settings can be accessed via the Ingame Settings UI (Found in the list of Mod buttons), but other things like Scene settings, Movement scripts and some other options can only be changed from within the config files.
 
 You can reload the Camera2 config files while the game is running by pressing CTRL+Shift+F1
 
