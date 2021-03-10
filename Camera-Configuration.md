@@ -1,6 +1,6 @@
 # Camera configs (Camera2/Cameras/*.json)
 
-To add more Cameras you can either use the Ingame settings UI, or copy the generated main camera config with a different name and edit it as you like.
+To add more Cameras you can either use the Ingame settings UI, or copy the generated main camera config with a different name and edit it as you like (If you go the manual route make sure to not have multiple cameras on the same layer).
 
 ### Recommendation
 
