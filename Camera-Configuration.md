@@ -81,3 +81,6 @@ You can pass a list of movement script names here of which a random one will be 
 
 **fromOrigin**   
 When true the `targetPos` and `targetRot` get overwritten when a movement script is in action
+
+**enableInMenu**
+Enables movement scripts outside of songs
