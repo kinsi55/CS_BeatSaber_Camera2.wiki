@@ -21,8 +21,8 @@ Time in seconds over which the frame's values will be transitioned to coming fro
 ## holdTime
 Time in seconds to wait before processing the next frame
 
-## FOV (Optional value, Defaults to no change)
+## FOV (Optional value, defaults to no change)
 Can be used to change the cameras FOV
 
-## transition (Optional value, Defaults to Linear)
+## transition (Optional value, defaults to Linear)
 Can be `Linear` or `Eased`
