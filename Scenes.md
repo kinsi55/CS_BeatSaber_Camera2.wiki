@@ -47,14 +47,14 @@ Heres a couple of examples for how the "customScenes" and "customSceneBindings" 
 
 - You want a scene called "Fullscreen Firstperson only" which only contains one camera called "FirstPerson" and can be enabled by pressing F2:
 
-![Config Example 1](Screenshots/customScenesExample1.jpg)
+![Config Example 1](../raw/master/Screenshots/customScenesExample1.jpg)
 
 - You want to add a second scene which contains a smaller first person camera and one positionable camera and have that bound to F3:
 
-![Config Example 2](Screenshots/customScenesExample2.jpg)
+![Config Example 2](../raw/master/Screenshots/customScenesExample2.jpg)
 
 ### Custom scenes UI
 
 If you have at least one custom scene defined when the game is started you will get this UI inside the game which allows you to switch to / from custom scenes without needing access to a keyboard: 
 
-![Scenes UI](Screenshots/customScenesUI.jpg)
+![Custom Scenes UI](../raw/master/Screenshots/customScenesUI.jpg)
