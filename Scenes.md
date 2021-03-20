@@ -1,4 +1,4 @@
-With Camera Plus you can have multiple profiles and a different set of cameras per profile, with Camera2 you instead have your pool of all cameras and can enable or disable them per scene. If you need more specific scenes for certain situations that dont fit a gameplay situation you can use [Custom Scenes](#Custom Scenes).
+With Camera Plus you can have multiple profiles and a different set of cameras per profile, with Camera2 you instead have your pool of all cameras and can enable or disable them per scene. If you need more specific scenes for certain situations that dont fit a gameplay situation you can use [Custom Scenes](#custom-scenes).
 
 Currently, there are these scenes:
 
