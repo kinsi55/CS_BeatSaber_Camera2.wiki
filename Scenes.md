@@ -1,4 +1,4 @@
-With Camera Plus you could have multiple profiles and a different set of cameras per profile, with Camera2 you instead have your pool of all cameras and can enable or disable them per scene.
+With Camera Plus you could have multiple profiles and a different set of cameras per profile, with Camera2 you instead have your pool of all cameras and can enable or disable them per scene. If you need more specific scenes for certain situations that dont fit a gameplay situation you can use [Custom Scenes](#Custom Scenes).
 
 Currently, there are these scenes:
 
@@ -10,7 +10,6 @@ Currently, there are these scenes:
 - PlayingMulti
 - Replay
 - FPFC
-- Custom1 / Custom2 / Custom3
 
 Scenes have a hierarchy / priority order to them, The more "Specific" a scene is the higher its priority is when deciding which scene should be used. These hierarchies are:
 
@@ -36,4 +35,26 @@ Scenes have a hierarchy / priority order to them, The more "Specific" a scene is
 
 # Custom Scenes
 
-Custom scenes can be used to toggle to "special" views, as an example you could have a "Lightshow" cam you use for breaks as a streamer. If you are on a custom scene and want to switch to the scene that should be active right now you can do that by pressing "F1".
+Custom scenes can be used to build "Special" views that dont fit a specific gameplay situation / which are used sparingly, like for example a fullscreen static thirdperson camera for lightshows to use in a break or something.
+
+Custom Scenes can currently only be configured by editing the Scenes.json found in the Camera2 settings folder.
+
+Keep in mind that, by default, **Camera2 will still switch away from custom scenes if the game scene changes**. If you want to change this behaviour so that Camera2 stays on custom scenes until you manually disable it, you need to change `autoswitchFromCustom` to `false` in the Scenes.json config.
+
+## Examples
+
+Heres a couple of examples for how the "customScenes" and "customSceneBindings" values need to look like inside the Scenes.json file
+
+- You want a scene called "Fullscreen Firstperson only" which only contains one camera called "FirstPerson" and can be enabled by pressing F2:
+
+![Config Example 1](Screenshots/customScenesExample1.jpg)
+
+- You want to add a second scene which contains a smaller first person camera and one positionable camera and have that bound to F3:
+
+![Config Example 2](Screenshots/customScenesExample2.jpg)
+
+### Custom scenes UI
+
+If you have at least one custom scene defined when the game is started you will get this UI inside the game which allows you to switch to / from custom scenes without needing access to a keyboard: 
+
+![Scenes UI](Screenshots/customScenesUI.jpg)
