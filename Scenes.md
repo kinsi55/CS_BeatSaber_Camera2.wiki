@@ -41,7 +41,7 @@ Custom Scenes can currently only be configured by editing the Scenes.json found 
 
 Keep in mind that, by default, **Camera2 will still switch away from custom scenes if the game scene changes**. If you want to change this behaviour so that Camera2 stays on custom scenes until you manually disable it, you need to change `autoswitchFromCustom` to `false` in the Scenes.json config.
 
-Heres [a little video walkthrough](https://gfycat.com/ifr/shamelessbaggyafricanaugurbuzzard?hd=1) curtesy of [Fefeland](https://www.twitch.tv/fefeland) on custom scenes!
+Heres [a little video walkthrough](https://www.youtube.com/watch?v=od7GAKRogMc) curtesy of [Fefeland](https://www.twitch.tv/fefeland) on custom scenes!
 
 ## Examples
 
