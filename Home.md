@@ -7,3 +7,8 @@ You can reload the Camera2 config files while the game is running by pressing CT
 Repositioning the Camera windows can be done via drag and drop **on the desktop**, resizing them can be done like one would expect with the bottom right corner on the preview.
 
 Positioning postionable cameras (Third person) can be done from within VR by holding the respective camera with your trigger and moving it around.
+
+# FAQ
+
+**Q:** Can I set an *exact* number for rotation / position of positionable cameras?
+**A:** Yes, you can manually configure an exact number for the rotation / position in the config file: https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Camera-Configuration#targetpos--targetrot
