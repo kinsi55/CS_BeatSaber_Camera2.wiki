@@ -10,5 +10,8 @@ Positioning postionable cameras (Third person) can be done from within VR by hol
 
 # FAQ
 
-**Q:** Can I set an *exact* number for rotation / position of positionable cameras?
+**Q:** Can I set an *exact* number for rotation / position of positionable cameras?   
 **A:** Yes, you can manually configure an exact number for the rotation / position in the config file: https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Camera-Configuration#targetpos--targetrot
+
+**Q:** Can I toggle between Firstperson and Thirdperson?   
+**A:** Yes, you can set such a thing up with [Custom Scenes](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Scenes#custom-scenes)
