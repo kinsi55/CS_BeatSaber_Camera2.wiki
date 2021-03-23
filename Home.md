@@ -17,7 +17,7 @@ Positioning postionable cameras (Third person) can be done from within VR by hol
 **A:** Yes, you can set such a thing up with [Custom Scenes](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Scenes#custom-scenes)
 
 **Q:** Why is Camera2 not showing up in my mods menu?   
-**A:** This can pretty much only be down to two causes: Either you have CameraPlus installed (Which for obvious reasons cannot be installed at the same time as Camera2), or your install is broken.
+**A:** This can pretty much only be down to two causes: Either you have CameraPlus installed (Which for obvious reasons cannot be installed at the same time as Camera2), or you have a version thats incompatible with your game version. If its neither of these your install is broken in one way or another.
 
 **Q:** Literally anything else   
 **A:** Read the other wiki pages / use common sense
