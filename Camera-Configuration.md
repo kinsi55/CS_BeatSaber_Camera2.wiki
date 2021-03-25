@@ -77,7 +77,7 @@ Makes the camera follow the rotation on 360 maps
 
 ## MovementScript
 **scriptList**   
-You can pass a list of movement script names here of which a random one will be picked on every map load
+You can pass a list of movement script names(Without the .json!) here of which a random one will be picked on every map load
 
 **fromOrigin**   
 When true the `targetPos` and `targetRot` get overwritten when a movement script is in action
