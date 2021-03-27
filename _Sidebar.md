@@ -1,4 +1,4 @@
-[Home / FAQ](wiki)
+[Home / FAQ]()
 
 ### Config files
 
