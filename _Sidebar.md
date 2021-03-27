@@ -1,0 +1,1 @@
+[Home / FAQ](/wiki)
