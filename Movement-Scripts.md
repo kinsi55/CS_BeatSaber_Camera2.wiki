@@ -2,6 +2,10 @@
 
 The "known" format for movement scripts was changed from Camera Plus, it is no longer a list of movements, but of keyframes. If you try to load a Camera Plus movement script with Camera2 it will be converted to the new format automatically.
 
+# Example Movement Script Setup / Configuration
+
+![MovementScriptExample](../raw/master/Screenshots/movementScriptExample.jpg)
+
 # Format
 
 ## syncToSong
@@ -26,7 +30,3 @@ Can be used to change the cameras FOV
 
 ## transition (Optional value, defaults to Linear)
 Can be `Linear` or `Eased`
-
-# Example movementscript setup
-
-![MovementScriptExample](../raw/master/Screenshots/movementScriptExample.jpg)
