@@ -1,4 +1,13 @@
-[Home / FAQ]()
+[Home / FAQ](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki)
 
-### Config files
+### Config files / Configuration
 
+- [Camera Config](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Camera-Configuration)
+- [Scenes Config](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Scenes-Configuration)
+- [Movement Scripts](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Movement-Scripts)
+
+### Infos
+
+- [Scenes System](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Scenes)
+- [Custom Scenes](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Scenes#custom-scenes)
+- [Movement Scripts](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Movement-Scripts#example-movement-script-setup--configuration)
