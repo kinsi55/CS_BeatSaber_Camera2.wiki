@@ -26,3 +26,7 @@ Can be used to change the cameras FOV
 
 ## transition (Optional value, defaults to Linear)
 Can be `Linear` or `Eased`
+
+# Example movementscript setup
+
+![MovementScriptExample](../raw/master/Screenshots/movementScriptExample.jpg)
