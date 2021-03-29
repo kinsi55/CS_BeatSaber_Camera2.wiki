@@ -76,6 +76,8 @@ Changes your HUD visibility to `false` (Hidden) if you're playing a Noodle or Ma
 Makes the camera follow the rotation on 360 maps
 
 ## MovementScript
+[Example usage for Movement Scripts](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Movement-Scripts#example-movement-script-setup--configuration)
+
 **scriptList**   
 You can pass a list of movement script names(Without the .json!) here of which a random one will be picked on every map load
 
@@ -84,5 +86,3 @@ When true the `targetPos` and `targetRot` get overwritten when a movement script
 
 **enableInMenu**   
 Enables movement scripts outside of songs
-
-[Example usage for Movement Scripts](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Movement-Scripts#example-movement-script-setup--configuration)
