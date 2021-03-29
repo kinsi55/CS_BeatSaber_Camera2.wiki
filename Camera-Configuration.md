@@ -84,3 +84,5 @@ When true the `targetPos` and `targetRot` get overwritten when a movement script
 
 **enableInMenu**   
 Enables movement scripts outside of songs
+
+[Example usage for Movement Scripts](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Movement-Scripts#example-movement-script-setup--configuration)
