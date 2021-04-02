@@ -10,7 +10,7 @@ Positioning postionable cameras (Third person) can be done from within VR by hol
 
 # FYI
 
-**The current Camera2 release in Modassistant is pretty outdated! I suggest you to manually update to [the latest version released here](https://github.com/kinsi55/CS_BeatSaber_Camera2/releases) to ge the latest features and bugfixes!**
+###The current Camera2 release in Modassistant is pretty outdated! I suggest you to manually update to [the latest version released here](https://github.com/kinsi55/CS_BeatSaber_Camera2/releases) to ge the latest features and bugfixes!
 
 # FAQ
 
