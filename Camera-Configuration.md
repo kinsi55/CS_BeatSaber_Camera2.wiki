@@ -8,7 +8,7 @@ For anything but the main "full screen" camera I strongly recommend you to set A
 
 ### Moving around Positionable cameras
 
-To move around / position positionable cameras you hover over the Cylinder of the camera and hold the trigger, you can the position it as you like and release to confirm.
+To move around / position positionable cameras you hover over the Cylinder of the camera and hold the trigger, you can then position it as you like and release to confirm. This is also possible while being in FPFC if you would like to do that.
 
 ## viewRect
 Represents the position of the camera view on your screen, x/y 0/0 is the bottom left corner of the window. If you set the width and / or height to -1 it will follow whatever the Screen width / height is respectively.
