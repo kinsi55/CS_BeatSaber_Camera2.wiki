@@ -33,54 +33,58 @@ Can be `Linear` or `Eased`
 
 # Example Script
 
-`{`
-  `"syncToSong": false,`
-  `"frames": [`
-    `{`
-      `"position": {`
-        `"x": -4.452,`
-        `"y": 1.255,`
-        `"z": -0.396`
-      `},`
-      `"FOV": 100,`
-      `"rotation": {`
-        `"x": 355.177,`
-        `"y": 87.821,`
-        `"z": 0`
-      `},`
-      `"holdTime": 3`
-    `},`
-    `{`
-      `"position": {`
-        `"x": -0.721,`
-        `"y": 2.003,`
-        `"z": 7.825`
-      `},`
-      `"FOV": 23,`
-      `"duration": 10,`
-      `"holdTime": 2,`
-      `"rotation": {`
-        `"x": 6.35,`
-        `"y": 173.716,`
-        `"z": 0`
-      `},`
-      `"transition": "Eased"`
-    `},`
-    `{`
-      `"position": {`
-        `"x": 0.074,`
-        `"y": 1.077,`
-        `"z": -2.689`
-      `},`
-      `"FOV": 90,`
-      `"duration": 3,`
-      `"holdTime": 2,`
-      `"rotation": {`
-        `"x": 5.351,`
-        `"y": 359.423,`
-        `"z": 0`
-      `},`
-      `"transition": "Linear"`
-    `}`
-  `]`
-`}`
+You can save this as under any name.json in your MovementScripts folder and assign it to a camera to see the effect
+
+```
+{
+  "syncToSong": false,
+  "frames": [
+    {
+      "position": {
+        "x": -4.452,
+        "y": 1.255,
+        "z": -0.396
+      },
+      "FOV": 100,
+      "rotation": {
+        "x": 355.177,
+        "y": 87.821,
+        "z": 0
+      },
+      "holdTime": 3
+    },
+    {
+      "position": {
+        "x": -0.721,
+        "y": 2.003,
+        "z": 7.825
+      },
+      "FOV": 23,
+      "duration": 10,
+      "holdTime": 2,
+      "rotation": {
+        "x": 6.35,
+        "y": 173.716,
+        "z": 0
+      },
+      "transition": "Eased"
+    },
+    {
+      "position": {
+        "x": 0.074,
+        "y": 1.077,
+        "z": -2.689
+      },
+      "FOV": 90,
+      "duration": 3,
+      "holdTime": 2,
+      "rotation": {
+        "x": 5.351,
+        "y": 359.423,
+        "z": 0
+      },
+      "transition": "Linear"
+    }
+  ]
+}
+```
