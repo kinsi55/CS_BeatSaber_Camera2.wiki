@@ -11,3 +11,4 @@
 - [Scenes System](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Scenes)
 - [Custom Scenes](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Scenes#custom-scenes)
 - [Movement Script example setup](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Movement-Scripts#example-movement-script-setup--configuration)
+- [Camera2 with VMC](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Camera2-with-VMC)
