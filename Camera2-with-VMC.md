@@ -1,3 +1,3 @@
 Altho VMC does not officially support Camera2 you can use the [VMCAvatar-BS](https://github.com/nagatsuki/VMCAvatar-BS) plugin to have your avatar render directly within BeatSaber using the Information provided by VMC.
 
-I will add support for VMCProtocol into Camera2 so you can send the Camera2 camera positions to VMC if you want to use the "Traditional" / greenscreen type setup which is apparently less resource intensive.
+If you want to use the "Tradidional" implementation and greenscreen the VMC window on top of your game window instead (Less performance heavy but also less flexible) you can enable the VMCProtocol in the config of the camera whose position / FOV should be sent to VMC for rendering.
