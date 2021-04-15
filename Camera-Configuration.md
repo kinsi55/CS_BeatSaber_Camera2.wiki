@@ -49,7 +49,7 @@ Unfortunately due to how Unity works it is not really possible to smoothly rende
 **fpsLimit**   
 Maximum Frames to render per second
 
-## Smoothfollow
+## Smoothfollow (Non-Positionable only)
 **position / rotation**   
 Defines how much smoothing there should be, the lower the number the more smoothing there is
 
@@ -75,7 +75,7 @@ Changes your HUD visibility to `false` (Hidden) if you're playing a Noodle or Ma
 ## Follow360
 Makes the camera follow the rotation on 360 maps
 
-## MovementScript
+## MovementScript (Positionable only)
 [Example usage for Movement Scripts](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Movement-Scripts#example-movement-script-setup--configuration)
 
 **scriptList**   
@@ -86,3 +86,12 @@ When true the `targetPos` and `targetRot` get overwritten when a movement script
 
 **enableInMenu**   
 Enables movement scripts outside of songs
+
+## VMCProtocol (Positionable only)
+Used by [Virtual Motion Capture](https://github.com/sh-akira/VirtualMotionCapture) to receive the position and FOV of your main camera so that its composition aligns with the game.
+
+**mode**   
+Used to configure the VMCProtocol mode for this camera, currently implemented are `Disabld` and `Sender`
+
+**destination**
+The target `IP:port` of your VMC instance, you probably dont need to touch this if its running on the same PC.
