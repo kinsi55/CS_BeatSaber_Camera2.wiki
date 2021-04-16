@@ -4,7 +4,7 @@
 Automatically switch to the respective scenes
 
 ## autoswitchFromCustom
-When on one of the custom scenes, setting this to False will make it so Camera2 will not automatically switch away from it
+When on one of the custom scenes, setting this to `false` will make it so Camera2 will not automatically switch away from it
 
 ## scenes
 The scenes and which cameras (List of names) should be active in them
