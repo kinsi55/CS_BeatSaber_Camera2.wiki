@@ -17,7 +17,7 @@ When true (default), the movement script will only play once and stay on the las
 # Frames
 
 ## position / rotation
-Should be obvious. An easy way to get positions / rotations is to manually reposition a camera and the copy the position / rotation from the camera config.
+Should be obvious. An easy way to get positions / rotations is to manually reposition a camera and then copy the position / rotation from the camera config.
 
 ## duration
 Time in seconds over which the frame's values will be transitioned to coming from the previous state.
