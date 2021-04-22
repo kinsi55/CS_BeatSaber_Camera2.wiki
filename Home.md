@@ -8,10 +8,6 @@ Repositioning the Camera windows can be done via drag and drop **on the desktop*
 
 Positioning postionable cameras (Third person) can be done from within VR by holding the respective camera with your trigger and moving it around.
 
-# FYI
-
-### The current Camera2 release in Modassistant is pretty outdated! I suggest you to manually update to [the latest version released here](https://github.com/kinsi55/CS_BeatSaber_Camera2/releases) to get the latest features and bugfixes!
-
 # FAQ
 
 **Q:** _Can I set an *exact* number for rotation / position of positionable cameras?_   
