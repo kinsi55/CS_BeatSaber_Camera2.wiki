@@ -82,8 +82,7 @@ You can save this as under any name.json in your MovementScripts folder and assi
         "x": 5.351,
         "y": 359.423,
         "z": 0
-      },
-      "transition": "Linear"
+      }
     }
   ]
 }
