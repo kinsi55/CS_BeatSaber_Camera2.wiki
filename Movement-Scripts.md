@@ -39,6 +39,7 @@ You can save this as under any name.json in your MovementScripts folder and assi
 {
   "syncToSong": false,
   "frames": [
+
     {
       "position": {
         "x": -4.452,
@@ -53,6 +54,7 @@ You can save this as under any name.json in your MovementScripts folder and assi
       },
       "holdTime": 3
     },
+
     {
       "position": {
         "x": -0.721,
@@ -69,6 +71,7 @@ You can save this as under any name.json in your MovementScripts folder and assi
       },
       "transition": "Eased"
     },
+
     {
       "position": {
         "x": 0.074,
@@ -84,6 +87,7 @@ You can save this as under any name.json in your MovementScripts folder and assi
         "z": 0
       }
     }
+
   ]
 }
 ```
