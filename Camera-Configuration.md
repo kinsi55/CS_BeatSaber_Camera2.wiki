@@ -4,7 +4,7 @@ To add more Cameras you can either use the Ingame settings UI, or copy the gener
 
 ### Recommendation
 
-For anything but the main "full screen" camera I strongly recommend you to set Anti Aliasing to 2 or 4, and the render scale to something like 1.3-1.4 if your hardware is capable of handling it, this strongly increases the visual quality.
+I strongly recommend you to set Anti Aliasing to 2 or 4, and the render scale to something like 1.3-1.4 if your hardware is capable of handling it, this strongly increases the visual quality.
 
 ### Moving around Positionable cameras
 
