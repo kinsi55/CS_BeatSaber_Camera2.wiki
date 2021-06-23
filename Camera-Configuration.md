@@ -41,6 +41,9 @@ Can be `Visible`, `Transparent` or `Hidden`
 **Notes**   
 Can be `Visible`, `Hidden` or `ForceCustomNotes` - The latter makes it so the Camera will show your used custom notes, even when you configure Custom Notes to only show them in VR
 
+**Avatars**   
+Can be `Visible`, `Hidden` or `ForceVisibleInFP` - The latter makes it so the Camera will show your avatar even when it normally wouldnt because its a FirstPerson camera
+
 ## orthographic   
 Makes the camera use an orthographic projection instead of perspective. The FOV is still used to configure the "FOV" (orthographic size).
 
