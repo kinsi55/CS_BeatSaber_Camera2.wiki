@@ -16,8 +16,8 @@ Positioning postionable cameras (Third person) can be done from within VR by hol
 **Q:** _Can I toggle between Firstperson and Thirdperson?_   
 **A:** Yes, you can set such a thing up with [Custom Scenes](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Scenes#custom-scenes)
 
-**Q:** _The camera is super far back in Replays, can I fix that?_   
-**A:** Currently, the offset of Scoresaber is applied an top of whatever you possibly use in Camera2 - To fix that you can edit your ScoreSaber config which is in `UserData/ScoreSaber/ScoreSaber.json` and set the `replayCameraZOffset` which defaults to `-1.0` to `0.0` instead, this way only your configured Camera2 offset will apply
+**Q:** _The camera is super close in Replays, can I fix that?_   
+**A:** if you want the camera to be further back in replays you can simply create another first person camera with a big(ger) Z offset and assign that camera to be used on the replay scene. Make sure to assign your "normal" camera to the menu scene if you do that ofc. 
 
 **Q:** _Does Camera2 somehow limit / change the refresh rate of the game?_   
 **A:** Usually when you dont have a HMD connected, or if you're on Oculus and dont have the HMD on your head, the game would end up in a state where it renders at an unlimited, in most cases, like 300-400 FPS - This is obviously unnecessary and undesired.
