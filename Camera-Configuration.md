@@ -11,7 +11,7 @@ I strongly recommend you to set Anti Aliasing to 2 or 4, and the render scale to
 To move around / position positionable cameras you hover over the Cylinder of the camera and hold the trigger, you can then position it as you like and release to confirm. This is also possible while being in FPFC if you would like to do that.
 
 ## viewRect
-Represents the position of the camera view on your screen, x/y 0/0 is the bottom left corner of the window. If you use a negative value it is used as a fraction based off your game resultion. For example, setting x/y to `-0.5` and width/height to `-0.5` respectively will have the cameras screen be 1/4th of the screen size and offset to the top right corner.
+Represents the position of the camera view on your screen, x/y 0/0 is the bottom left corner of the window. If you use a negative value it is used as a fraction based off your game resultion. For example, setting x/y to `-0.5` and width/height to `-0.5` respectively will have the cameras screen be 1/4th of the screen size and offset to the top right corner. `locked` can be used to prevent the screen position / size from being changed in the game window.
 
 ## targetPos / targetRot
 When this is a positionable camera it represents the position of the camera in the world, when its a first person camera its the offset to the HMD position
