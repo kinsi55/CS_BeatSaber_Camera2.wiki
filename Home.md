@@ -13,6 +13,9 @@ Positioning postionable cameras (Third person) can be done from within VR by hol
 **Q:** _Can I set an *exact* number for rotation / position of positionable cameras? Can I add an offset / rotation to Firstperson cameras?_   
 **A:** Yes, you can manually configure an exact number for the rotation / position (And any other value for that matter) in the config file: https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Camera-Configuration#targetpos--targetrot
 
+**Q:** _Why is there no desktop UI?_   
+**A:** Implementing a desktop UI with just code (Which is what I'd need to do) is a massive pain for little gain. 99% of the camera settings are "Set and forget". If you really want to change stuff from the desktop you can either change the values in the camera config files and reload the settings, or use FPFC to control the game with your Keyboard and Mouse.
+
 **Q:** _Can I toggle between Firstperson and Thirdperson?_   
 **A:** Yes, you can set such a thing up with [Custom Scenes](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Scenes#custom-scenes)
 
