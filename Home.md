@@ -25,7 +25,7 @@ In situations where the HMD isnt connected / unavailable Camera2 will limit the 
 In any case, no camera will / can refresh at a higher refresh rate than what your HMD runs at (Assuming there is one available)
 
 **Q:** _Why is Camera2 not showing up in my mods menu?_   
-**A:** This can pretty much only be down to two causes: Either you have CameraPlus installed (Which for obvious reasons cannot be installed at the same time as Camera2), or you have a version thats incompatible with your game version. If its neither of these your install is broken in one way or another.
+**A:** This can pretty much only be down to two causes: Either you have CameraPlus installed (Which for obvious reasons cannot be installed at the same time as Camera2), or you have a version thats incompatible with your game version. If its neither of these your install is broken in one way or another. One possible thing to resolve that is to reset (delete) your saved Camera2 config folder in the UserData folder.
 
 **Q:** _Literally anything else_   
 **A:** Read the other wiki pages / use common sense. If you feel like this FAQ is missing something feel free to check out the Discussions or start a new one!
