@@ -8,6 +8,7 @@ Currently, there are these scenes:
 - Playing360
 - PlayingModmap
 - PlayingMulti
+- SpectatingMulti
 - Replay
 - FPFC
 
