@@ -18,9 +18,10 @@ Scenes have a hierarchy / priority order to them, The more "Specific" a scene is
 1. FPFC, If active
 
 * Group 2 (If playing a song)
-1. Replay / PlayingMulti
-2. PlayingModmap / Playing360
-3. Playing
+1. SpectatingMulti
+2. Replay / PlayingMulti
+3. PlayingModmap / Playing360
+4. Playing
 
 * Group 3
 1. MultiplayerMenu
