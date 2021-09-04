@@ -4,7 +4,7 @@ All config files related to Camera2 can be found in the `Beat Saber/UserData/Cam
 
 You can reload the Camera2 config files while the game is running by pressing **CTRL+Shift+F1**
 
-Repositioning the Camera windows can be done via drag and drop **on the desktop**, resizing them can be done like one would expect with the bottom right corner on the preview.
+Repositioning the Camera windows can be done via drag and drop **on the desktop**, resizing them can be done like one would expect with the corners on the preview.
 
 Positioning postionable cameras (Third person) can be done from within VR by holding the respective camera with your trigger and moving it around.
 
