@@ -6,7 +6,7 @@ You can reload the Camera2 config files while the game is running by pressing **
 
 Repositioning the Camera windows can be done via drag and drop **on the desktop**, resizing them can be done like one would expect with the corners on the preview.
 
-Positioning postionable cameras (Third person) can be done from within VR by holding the respective camera with your trigger and moving it around.
+Positioning postionable cameras (Third person) can be done from within VR or FPFC by holding the respective camera with your trigger and moving it around.
 
 # FAQ
 
