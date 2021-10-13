@@ -6,6 +6,8 @@ The "known" format for movement scripts was changed from Camera Plus, it is no l
 
 ![MovementScriptExample](../raw/master/Screenshots/movementScriptExample.jpg)
 
+The Movementscripts must be manually assigned to the respective camera on which it should be active, the bottom part of the Screenshot is [the part of the Camera config related to that](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Camera-Configuration#movementscript-positionable-only)
+
 # Format
 
 ## syncToSong
