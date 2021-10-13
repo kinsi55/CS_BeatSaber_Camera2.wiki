@@ -33,7 +33,7 @@ Can be `Linear` or `Eased`
 
 # Example Script
 
-You can save this as under any name.json in your MovementScripts folder and assign it to a camera to see the effect
+You can save this as under any name.json in your MovementScripts folder and [assign it to a camera](#example-movement-script-setup--configuration) to see the effect
 
 ```
 {
