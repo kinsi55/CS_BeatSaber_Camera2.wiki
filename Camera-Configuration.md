@@ -29,7 +29,7 @@ Can be `FirstPerson` or `Positionable` (Third person)
 Defines the visibility of the positionable camera, can be `Visible`, `HiddenWhilePlaying` or `Hidden`
 
 ## farZ
-Render distance limit of the camera. Defaults to 1000 which is essentially unlimited
+Render distance limit of the camera. Defaults to 5000 which is essentially unlimited
 
 ## previewScreenSize
 Defines the base size of the ingame preview of what this camera sees (For positionable cameras), can be 0.3 to 3
