@@ -27,7 +27,7 @@ Positioning postionable cameras (Third person) can be done from within VR or FPF
 In situations where the HMD isnt connected / unavailable Camera2 will limit the game to either the highest refresh rate of all active cameras, or if all active cameras are set to 0 ("Unlimited") to the refresh rate of your monitor.
 In any case, no camera will / can refresh at a higher refresh rate than what your HMD runs at (Assuming there is one available)
 
-**Q:** _How does one create Movement Scripts?_
+**Q:** _How does one create Movement Scripts?_   
 **A:** Movement Scripts allow changing a cameras position / rotation and FOV over time, thus you need to define those values. See the [Movement Script Wiki](https://github.com/kinsi55/CS_BeatSaber_Camera2/wiki/Movement-Scripts) for defails on the Format and an example script. There is also a thirdparty solution called [B2C2](https://github.com/KandyWrong/blender2camera2#blender2camera2) which allows you to create your animations in Blender and export them to Camera2
 
 **Q:** _Why is Camera2 not showing up in my mods menu?_   
