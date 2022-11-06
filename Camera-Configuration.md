@@ -65,8 +65,8 @@ Maximum Frames to render per second
 **position / rotation**   
 Defines how much smoothing there should be, the lower the number the more smoothing there is
 
-**forceUpright**   
-Ignores sideways head tilt making it always upright
+**limits**   
+Allows you to limit the range of motion / rotation that this camera has. Every value is formatted as `Minimum:Maximum`. The default / unlimited is `-Infinity:Infinity`
 
 **followReplayPosition**   
 If enabled, while watching a replay the first person camera will be attached to the replay position instead of whatever else it would be (HMD / FPFC)
