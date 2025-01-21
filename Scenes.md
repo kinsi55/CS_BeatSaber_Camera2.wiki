@@ -37,6 +37,8 @@ Scenes have a hierarchy / priority order to them, The more "Specific" a scene is
 
 - You are watching the replay of a Modmap and have cameras assigned to the `Replay` scene, as `Replay` has a higher priority than `PlayingModmap`, the `Replay` scene will be used
 
+- You are in a normal Level and have 10 Cameras, but all of these cameras do not have any scene assigned to them except one which is assigned to PlayingModmap - Since you are playing a normal Level (4) and your only actually assigned Camera is on 3 (PlayingModmap) Camera2 would not have any cameras to render, as a fallback in this case **ALL** of your cameras will be rendered
+
 # Custom Scenes
 
 Custom scenes can be used to build "Special" views that dont fit a specific gameplay situation / which are used sparingly, like for example a fullscreen static thirdperson camera for lightshows to use in a break or something.
